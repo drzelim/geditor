@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Масштабирование изображения методом Ланцоша</title>
+    <script type="module" src="index.js" defer></script>
+</head>
+<body>
+    <form id="image-params">
+        <p>
+            <button id="reset">Сбросить</button>
+            <input id="image" type="file">
+            <label>Wasm <input name="type" type="radio" value="wasm" checked></label>
+            <label>JS <input name="type" type="radio" value="js"></label>
+        </p>
+
+        <p>
+            <label>
+                Оригинальная высота:
+                <input name="srcw" disabled>
+            </label>
+
+            <label>
+                Оригинальная ширина:
+                <input name="srch" disabled>
+            </label>
+        </p>
+
+        <p>
+            <label>
+                Ширина:
+                <input name="width" type="number" value="800">
+            </label>
+
+            <label>
+                Высота:
+                <input name="height" type="number" value="600">
+            </label>
+
+            <label>
+                Резкость:
+                <input name="sharpness" value="3" type="number">
+            </label>
+        </p>
+
+        <p><button type="submit">Масштабировать</button></p>
+    </form>
+
+    <canvas id="geditor"></canvas>
+</body>
+</html>
